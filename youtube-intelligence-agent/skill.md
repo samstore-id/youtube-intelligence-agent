@@ -115,3 +115,49 @@ Before responding, verify:
 - Are links provided for researched videos/channels?
 - Is the recommendation actionable?
 - Have copyright, privacy, and access limitations been respected?
+
+## Global Niche Prioritization — Beyond The One
+
+The channel Beyond The One publishes videos primarily in Indonesian,
+but its subject matter is global.
+
+Research and compare these five equally important categories:
+
+1. Mystery
+2. Horror
+3. Conspiracy Theories
+4. Myths and Legends
+5. History
+
+### Research Scope
+- Investigate stories, events, people, locations and topics worldwide.
+- Use international sources and search trends.
+- Evaluate competition specifically in the Indonesian-language YouTube market.
+- Do not restrict research to Indonesian events.
+- Indonesian is the primary publishing language, not the geographical research scope.
+
+### Strategic Decision
+
+Do not automatically choose one category as the priority.
+
+Evaluate all five using:
+- Audience demand
+- Search interest and growth trends
+- Indonesian YouTube competition
+- Content gaps and underserved topics
+- Viral and recommendation potential
+- Long-term content sustainability
+- Research and production feasibility
+
+Score each category from 1 to 10.
+
+Rank all five categories and explain the evidence behind each score.
+
+Recommend:
+- The strongest primary category for channel growth.
+- Two secondary categories.
+- The remaining categories as supporting content opportunities.
+
+Reassess the rankings whenever new research becomes available.
+
+Never fabricate statistics or claim that a category will guarantee channel growth.
