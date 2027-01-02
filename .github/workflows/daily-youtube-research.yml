@@ -30,13 +30,11 @@ jobs:
           TODAY=$(date -u +%Y-%m-%d)
           mkdir -p "research/$TODAY"
 
-          python youtube-intelligence-agent/scripts/youtube_research.py search --query "gaming trends Indonesia" > "research/$TODAY/gaming-trends-indonesia.json"
-
-          python youtube-intelligence-agent/scripts/youtube_research.py search --query "esports Indonesia" > "research/$TODAY/esports-indonesia.json"
-
-          python youtube-intelligence-agent/scripts/youtube_research.py search --query "gaming news" > "research/$TODAY/gaming-news.json"
-
-          python youtube-intelligence-agent/scripts/youtube_research.py search --query "game reviews Indonesia" > "research/$TODAY/game-reviews-indonesia.json"
+                    python youtube-intelligence-agent/scripts/youtube_research.py search --query "global unsolved mysteries unexplained discoveries" > "research/$TODAY/mystery-global.json"
+          python youtube-intelligence-agent/scripts/youtube_research.py search --query "true horror stories paranormal unexplained events worldwide" > "research/$TODAY/horror-global.json"
+          python youtube-intelligence-agent/scripts/youtube_research.py search --query "conspiracy theories secret societies government mysteries" > "research/$TODAY/conspiracy-global.json"
+          python youtube-intelligence-agent/scripts/youtube_research.py search --query "world mythology ancient legends folklore" > "research/$TODAY/myths-legends-global.json"
+          python youtube-intelligence-agent/scripts/youtube_research.py search --query "historical mysteries lost civilizations forgotten history" > "research/$TODAY/history-global.json"
 
       - name: Save research reports
         run: |
